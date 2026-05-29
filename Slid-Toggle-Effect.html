@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide Toggle Effect</title>
+    <style>
+        #panel{
+            background: lightgreen;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <script src="jquery.js"></script>
+    <button id="slideBtn">Slide Toggle</button>
+    <div id="panel">
+        This is slide toggle content.
+    </div>
+    <script>
+        $(document).ready(function(){
+            $("#slideBtn").click(function(){
+                $("#panel").slideToggle(1000)
+            })
+        })
+    </script>
+</body>
+</html>

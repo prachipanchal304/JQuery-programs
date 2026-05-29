@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fade Toggle Effect</title>
+    <style>
+        #fadeBox{
+            width: 200px;
+            height: 200px;
+            background: orange;
+        }
+    </style>
+</head>
+<body>
+    <script src="jquery.js"></script>
+    <button id="fadeBtn">Fade Toggle</button>
+    <div id="fadeBox"></div>
+    <script>
+        $(document).ready(function(){
+            $("#fadeBtn").click(function(){
+                $("#fadeBox").fadeToggle(1000)
+            })
+        })
+    </script>
+</body>
+</html>

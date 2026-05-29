@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toggle-Effect</title>
+    <style>
+        #box{
+            width: 300px;
+            height: 200px;
+            background: skyblue;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <script src="jquery.js"></script>
+    <button id="togglebtn">Toggle Box</button>
+    <div id="box">
+        <h2>Hello students</h2>
+        <p>This is toggle effect example.</p>
+    </div>
+    <script>
+        $(document).ready(function(){
+            $("#togglebtn").click(function(){
+                $("#box").toggle(1000)
+            })
+        })
+    </script>
+</body>
+</html>

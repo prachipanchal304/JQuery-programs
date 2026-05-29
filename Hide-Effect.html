@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hide effect</title>
+    <style>
+        #box{
+            background: pink;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <script src="jquery.js"></script>
+    <button id="hidebtn">Hide Content</button>
+    <div id="box">
+        This content will hide.
+    </div>
+    <script>
+        $(document).ready(function(){
+            $("#hidebtn").click(function(){
+                $("#box").hide(1000)
+            })
+        })
+    </script>
+</body>
+</html>

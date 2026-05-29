@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>show effect</title>
+    <style>
+        #data{
+            display: none;
+            background: yellow;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <script src="jquery.js"></script>
+    <button id="showbtn">Show Content</button>
+    <div id="data">
+        Welcome to jQuery show Effect
+    </div>
+    <script>
+        $(document).ready(function(){
+            $("#showbtn").click(function(){
+                $("#data").show(1000)
+            })
+        })
+    </script>
+</body>
+</html>
